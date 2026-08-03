@@ -2,10 +2,20 @@ from datetime import datetime
 import json
 import os
 import re
+import sys
 from pypdf import PdfReader
 
 BASE_DIR = "./provas_vunesp"
 LOG_FILE = "erros_gabaritos.log"
+
+# Captura o ano passado via linha de comando (ex: python 01_gerar_gabarito.py 2026)
+ANO_ALVO = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else None
+
+
+def extrair_ano_caminho(caminho_str: str) -> int:
+    """Extrai ano de 4 dígitos do caminho da pasta ou arquivo."""
+    anos = re.findall(r"\b(19\d{2}|20\d{2})\b", caminho_str)
+    return int(anos[-1]) if anos else 0
 
 
 def registrar_log(mensagem):
@@ -83,9 +93,16 @@ def varrer_gabaritos_com_log():
     ignorados = 0
     com_problema = 0
 
-    print("Iniciando varredura de gabaritos (com filtro e geração de log)...\n")
+    filtro_info = f" (Filtrando apenas o ano: {ANO_ALVO})" if ANO_ALVO else ""
+    print(f"Iniciando varredura de gabaritos{filtro_info}...\n")
 
     for raiz, _, arquivos in os.walk(BASE_DIR):
+        # FILTRO DE ANO: Se ANO_ALVO foi passado, pula se o caminho não for do ano correspondente
+        if ANO_ALVO:
+            ano_caminho = extrair_ano_caminho(raiz)
+            if ano_caminho != 0 and ano_caminho != ANO_ALVO:
+                continue
+
         for arquivo in arquivos:
             if arquivo.lower().endswith("gabarito.pdf"):
                 caminho_pdf = os.path.join(raiz, arquivo)
@@ -123,6 +140,7 @@ def varrer_gabaritos_com_log():
                     com_problema += 1
 
     print("\n--- Resumo da Operação ---")
+    print(f"Ano processado: {ANO_ALVO if ANO_ALVO else 'Todos'}")
     print(f"Novos gabaritos convertidos: {convertidos}")
     print(f"Gabaritos ignorados (já existiam): {ignorados}")
     print(f"Gabaritos com alertas/erros salvos no log: {com_problema}")

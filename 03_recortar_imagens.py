@@ -1,32 +1,42 @@
-import os
 import glob
-import json
-import time
-import re  # Módulo para extrair o ano via expressão regular
-import fitz  # PyMuPDF
-from PIL import Image
 import io
-import pydantic
+import json
+import os
+import re  # Módulo para extrair o ano via expressão regular
+import sys
+import time
+from dotenv import load_dotenv
+import fitz  # PyMuPDF
 from google import genai
 from google.genai import types
-from dotenv import load_dotenv
+from PIL import Image
+import pydantic
 
 load_dotenv()
 
+# Captura o ano passado via linha de comando (ex: python 03_recortar_imagens_json.py 2026)
+ANO_ALVO = (
+    int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else None
+)
+
 ARQUIVO_HISTORICO = "historico.json"
 
+
 class FiguraDetectada(pydantic.BaseModel):
-    tipo: str  
-    numero_questao: str  
-    ymin: int  
-    xmin: int  
-    ymax: int  
-    xmax: int  
+    tipo: str
+    numero_questao: str
+    ymin: int
+    xmin: int
+    ymax: int
+    xmax: int
+
 
 class AnalisePagina(pydantic.BaseModel):
     figuras: list[FiguraDetectada]
 
+
 # --- GERENCIAMENTO DO HISTÓRICO JSON ---
+
 
 def carregar_historico():
     if os.path.exists(ARQUIVO_HISTORICO):
@@ -38,9 +48,11 @@ def carregar_historico():
             return []
     return []
 
+
 def salvar_historico(historico):
     with open(ARQUIVO_HISTORICO, "w", encoding="utf-8") as f:
         json.dump(historico, f, ensure_ascii=False, indent=2)
+
 
 def obter_ou_cadastrar_prova(identificador_pdf, historico):
     for registro in historico:
@@ -49,81 +61,94 @@ def obter_ou_cadastrar_prova(identificador_pdf, historico):
 
     novo_registro = {
         "nome": identificador_pdf,
-        "gemini": False,
-        "questoes": False
+        "imagens": False,
+        "questoes": False,
     }
     historico.append(novo_registro)
     salvar_historico(historico)
     return novo_registro
 
+
 def extrair_ano(caminho_completo):
-    """
-    Procura por uma sequência de 4 dígitos que represente um ano no caminho (ex: /2024/ ou /2008/).
+    """Procura por uma sequência de 4 dígitos que represente um ano no caminho.
+
     Retorna o ano como inteiro. Caso não encontre, retorna 0.
     """
-    # Procura por números de 4 dígitos entre 1900 e 2099 no caminho
-    anos_encontrados = re.findall(r'\b(19\d{2}|20\d{2})\b', caminho_completo)
+    anos_encontrados = re.findall(r"\b(19\d{2}|20\d{2})\b", caminho_completo)
     if anos_encontrados:
-        # Pega o último ano encontrado no caminho (costuma ser a pasta da prova)
         return int(anos_encontrados[-1])
     return 0
 
-def buscar_todos_os_pdfs(pasta_raiz):
-    """
-    Navega recursivamente por todas as pastas e subpastas encontrando arquivos PDF
-    e ordena dos anos mais recentes para os mais antigos.
-    """
+
+# 🚀 Adicionado filtro por ano
+def buscar_todos_os_pdfs(pasta_raiz, ano_filtro=None):
+    """Navega recursivamente por todas as pastas e subpastas encontrando
+    arquivos PDF e ordena dos anos mais recentes para os mais antigos."""
     pdfs_encontrados = []
     for raiz, _, arquivos in os.walk(pasta_raiz):
         for arq in arquivos:
             if arq.lower().endswith(".pdf") and "prova" in arq.lower():
                 caminho_completo = os.path.join(raiz, arq)
+                ano_pdf = extrair_ano(caminho_completo)
+
+                # Se o filtro de ano estiver ativo, pula outros anos
+                if ano_filtro and ano_pdf != 0 and ano_pdf != ano_filtro:
+                    continue
+
                 pdfs_encontrados.append(caminho_completo)
-    
-    # 🎯 ORDENAÇÃO: Do ano maior (mais recente) para o menor (mais antigo)
+
     pdfs_encontrados.sort(key=extrair_ano, reverse=True)
-    
     return pdfs_encontrados
+
 
 # --- EXTRAÇÃO RECURSIVA COM GEMINI 3.5 FLASH LITE ---
 
-def extrair_figuras_recursivo(pasta_raiz_provas, pasta_destino_base):
-    if not os.path.exists(pasta_destino_base):
-        os.makedirs(pasta_destino_base)
 
+def extrair_figuras_recursivo(pasta_raiz_provas):
     client = genai.Client()
-    
-    # 🔍 Busca e ordena todos os PDFs recursivamente do mais recente ao mais antigo
-    arquivos_pdf = buscar_todos_os_pdfs(pasta_raiz_provas)
+
+    # 🔍 Busca e filtra os PDFs conforme o ANO_ALVO
+    arquivos_pdf = buscar_todos_os_pdfs(
+        pasta_raiz_provas, ano_filtro=ANO_ALVO
+    )
+
+    filtro_info = f" (Ano filtrado: {ANO_ALVO})" if ANO_ALVO else ""
 
     if not arquivos_pdf:
-        print(f"❌ Nenhum arquivo PDF de prova encontrado em: {pasta_raiz_provas}")
+        print(
+            f"❌ Nenhum arquivo PDF de prova encontrado em: {pasta_raiz_provas}{filtro_info}"
+        )
         return
 
     historico = carregar_historico()
-    print(f"🔎 Encontrados {len(arquivos_pdf)} arquivo(s) de prova em subpastas.\n")
+    print(
+        f"🔎 Encontrados {len(arquivos_pdf)} arquivo(s) de prova em subpastas{filtro_info}.\n"
+    )
 
     for caminho_pdf in arquivos_pdf:
-        caminho_relativo = os.path.relpath(caminho_pdf, pasta_raiz_provas).replace("\\", "/")
-        
+        caminho_relativo = os.path.relpath(
+            caminho_pdf, pasta_raiz_provas
+        ).replace("\\", "/")
+
         registro = obter_ou_cadastrar_prova(caminho_relativo, historico)
 
-        if registro.get("gemini") is True:
-            print(f"⏩ Pulando '{caminho_relativo}' (gemini já é true).")
+        if registro.get("imagens") is True:
+            print(f"⏩ Pulando '{caminho_relativo}' (imagens já são true).")
             continue
 
-        subpasta_relativa = os.path.dirname(caminho_relativo)
-        pasta_destino_pdf = os.path.join(pasta_destino_base, subpasta_relativa)
-        
-        if not os.path.exists(pasta_destino_pdf):
-            os.makedirs(pasta_destino_pdf)
+        # 📁 Define a pasta /imagens DENTRO do diretório de onde o PDF está
+        pasta_diretorio_pdf = os.path.dirname(caminho_pdf)
+        pasta_destino_imagens = os.path.join(pasta_diretorio_pdf, "imagens")
+
+        if not os.path.exists(pasta_destino_imagens):
+            os.makedirs(pasta_destino_imagens)
 
         ano_detectado = extrair_ano(caminho_pdf)
         info_ano = f" [Ano: {ano_detectado}]" if ano_detectado > 0 else ""
         print(f"📂 Processando{info_ano}: {caminho_relativo}")
-        
+
         doc = fitz.open(caminho_pdf)
-        PAGINA_INICIAL = 2 
+        PAGINA_INICIAL = 2
 
         if len(doc) <= PAGINA_INICIAL:
             print(f"   ⚠️ PDF possui apenas {len(doc)} páginas. Ignorando...\n")
@@ -139,10 +164,14 @@ def extrair_figuras_recursivo(pasta_raiz_provas, pasta_destino_base):
             tem_desenhos = len(page.get_drawings()) > 30
 
             if not (tem_imagens or tem_desenhos):
-                print(f"   ⏩ Página {num_pagina} pulada localmente (apenas texto).")
+                print(
+                    f"   ⏩ Página {num_pagina} pulada localmente (apenas texto)."
+                )
                 continue
 
-            print(f"   🤖 Analisando página {num_pagina}/{len(doc)} com Gemini...")
+            print(
+                f"   🤖 Analisando página {num_pagina}/{len(doc)} com Gemini..."
+            )
 
             pix_full = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0))
             img_bytes = pix_full.tobytes("png")
@@ -195,32 +224,47 @@ def extrair_figuras_recursivo(pasta_raiz_provas, pasta_destino_base):
                     zoom = 300 / 72
                     mat = fitz.Matrix(zoom, zoom)
                     pix_recorte = page.get_pixmap(matrix=mat, clip=caixa_corte)
-                    
-                    num_q = str(fig.numero_questao).strip().replace("Questão", "").replace("questao", "").replace(".", "").strip()
+
+                    num_q = (
+                        str(fig.numero_questao)
+                        .strip()
+                        .replace("Questão", "")
+                        .replace("questao", "")
+                        .replace(".", "")
+                        .strip()
+                    )
                     if not num_q:
                         num_q = "00"
-                        
+
                     tipo_formatado = fig.tipo.lower().strip().replace(" ", "_")
-                    
+
                     nome_arquivo = f"q{num_q}_{tipo_formatado}_{idx + 1}.png"
-                    caminho_salvar = os.path.join(pasta_destino_pdf, nome_arquivo)
-                    
+                    caminho_salvar = os.path.join(
+                        pasta_destino_imagens, nome_arquivo
+                    )
+
                     pix_recorte.save(caminho_salvar)
                     qtd_total_figuras += 1
-                    print(f"      └─ ✂️ {tipo_formatado.capitalize()} da Questão {num_q} salva: {nome_arquivo}")
+                    print(
+                        f"      └─ ✂️ {tipo_formatado.capitalize()} da Questão {num_q} salva em: {caminho_salvar}"
+                    )
 
             except Exception as e:
                 print(f"      ❌ Erro na página {num_pagina}: {e}")
                 if "429" in str(e):
-                    print("      ⏳ Cota temporária excedida. Aguardando 30 segundos...")
+                    print(
+                        "      ⏳ Cota temporária excedida. Aguardando 30 segundos..."
+                    )
                     time.sleep(30)
 
-        registro["gemini"] = True
+        registro["imagens"] = True
         salvar_historico(historico)
-        print(f"   └─ ✅ Concluído! {qtd_total_figuras} figuras salvas. 'gemini' atualizado no histórico.\n")
+        print(
+            f"   └─ ✅ Concluído! {qtd_total_figuras} figuras salvas na pasta 'imagens'.\n"
+        )
+
 
 if __name__ == "__main__":
     PASTA_RAIZ_PROVAS = "./provas_vunesp"
-    PASTA_SAIDA = "./imagens_gemini"
 
-    extrair_figuras_recursivo(PASTA_RAIZ_PROVAS, PASTA_SAIDA)
+    extrair_figuras_recursivo(PASTA_RAIZ_PROVAS)

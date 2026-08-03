@@ -3,11 +3,11 @@ import io
 import json
 import os
 import re
+import sys
 import time
 from pathlib import Path
 from typing import List, Optional
 from dotenv import load_dotenv
-import fitz  # PyMuPDF
 from google import genai
 from google.genai import types
 from pydantic import BaseModel, Field
@@ -15,10 +15,14 @@ from pydantic import BaseModel, Field
 # Carrega a GEMINI_API_KEY do arquivo .env
 load_dotenv()
 
+# Captura o ano passado via linha de comando (ex: python 02_processar_questoes.py 2026)
+ANO_ALVO = (
+    int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else None
+)
+
 ARQUIVO_HISTORICO = Path("historico.json")
 BASE_DIR = Path("./provas_vunesp")
 CONSOLIDADO_FILE = Path("./questoes_consolidado.json")
-PASTA_IMAGENS = Path("./imagens")
 
 
 # ---------------------------------------------------------------------------
@@ -95,7 +99,7 @@ def obter_ou_cadastrar_prova(caminho_relativo: str, historico: list) -> dict:
     novo_registro = {
         "nome": caminho_relativo,
         "gemini": False,
-        "questoes": False
+        "questoes": False,
     }
     historico.append(novo_registro)
     salvar_json_seguro(ARQUIVO_HISTORICO, historico)
@@ -104,19 +108,31 @@ def obter_ou_cadastrar_prova(caminho_relativo: str, historico: list) -> dict:
 
 def extrair_ano_caminho(caminho_str: str) -> int:
     """Extrai ano de 4 dígitos do caminho."""
-    anos = re.findall(r'\b(19\d{2}|20\d{2})\b', caminho_str)
+    anos = re.findall(r"\b(19\d{2}|20\d{2})\b", caminho_str)
     return int(anos[-1]) if anos else 0
 
 
-def buscar_todos_os_pdfs(pasta_raiz: Path) -> list[Path]:
+# 🚀 ALTERAÇÃO 1: Adicionado parâmetro ano_filtro para buscar apenas o ano desejado
+def buscar_todos_os_pdfs(
+    pasta_raiz: Path, ano_filtro: Optional[int] = None
+) -> list[Path]:
     """Varre todas as pastas e ordena do ano mais recente ao mais antigo."""
     pdfs_encontrados = []
     for raiz, _, arquivos in os.walk(pasta_raiz):
         for arq in arquivos:
             if arq.lower().endswith(".pdf") and "prova" in arq.lower():
-                pdfs_encontrados.append(Path(raiz) / arq)
+                caminho_pdf = Path(raiz) / arq
+                ano_pdf = extrair_ano_caminho(str(caminho_pdf))
 
-    pdfs_encontrados.sort(key=lambda p: extrair_ano_caminho(str(p)), reverse=True)
+                # Se um ano específico foi passado, ignora arquivos de outros anos
+                if ano_filtro and ano_pdf != 0 and ano_pdf != ano_filtro:
+                    continue
+
+                pdfs_encontrados.append(caminho_pdf)
+
+    pdfs_encontrados.sort(
+        key=lambda p: extrair_ano_caminho(str(p)), reverse=True
+    )
     return pdfs_encontrados
 
 
@@ -130,7 +146,7 @@ def extrair_metadados_do_caminho(caminho_pdf: Path, pasta_raiz: Path) -> dict:
 
     # Caso a pasta pai seja o nome do concurso/órgão/cargo
     nome_pasta_pai = caminho_pdf.parent.name
-    
+
     if " - " in nome_pasta_pai:
         sub_partes = nome_pasta_pai.split(" - ")
         orgao = sub_partes[0].strip()
@@ -139,12 +155,7 @@ def extrair_metadados_do_caminho(caminho_pdf: Path, pasta_raiz: Path) -> dict:
         orgao = nome_pasta_pai
         cargo = "Geral"
 
-    return {
-        "banca": banca,
-        "ano": ano,
-        "orgao": orgao,
-        "cargo": cargo
-    }
+    return {"banca": banca, "ano": ano, "orgao": orgao, "cargo": cargo}
 
 
 def gerar_id_unico(metadados: dict, num_questao: int) -> str:
@@ -162,86 +173,29 @@ def gerar_id_unico(metadados: dict, num_questao: int) -> str:
     return f"{banca_str}_{ano_str}_{orgao_str}_{cargo_str}_Q{num_questao:02d}"
 
 
-def recortar_e_salvar_imagem(pagina: fitz.Page, rect: fitz.Rect, caminho_saida: Path, zoom: float = 3.0):
-    mat = fitz.Matrix(zoom, zoom)
-    pix = pagina.get_pixmap(matrix=mat, clip=rect)
-    pix.save(str(caminho_saida))
-
-
-def processar_recortes_pdf(caminho_pdf: Path, questoes: List[dict], pasta_imagens: Path):
-    doc = fitz.open(caminho_pdf)
-
-    for q in questoes:
-        num_q = q["prova"]["numero_questao_original"]
-        id_unico = q["id"]
-        midia = q.get("suporte_midia", {})
-
-        pag_encontrada = None
-        str_num_q = f"{num_q:02d}."
-
-        for num_pag in range(2, len(doc)):
-            page = doc[num_pag]
-            if page.search_for(str_num_q) or page.search_for(f"{num_q}."):
-                pag_encontrada = page
-                break
-
-        if not pag_encontrada and num_q == 1 and len(doc) >= 3:
-            pag_encontrada = doc[2]
-
-        if not pag_encontrada:
-            continue
-
-        for campo in ["imagem_inicio", "imagem_meio", "imagem_fim"]:
-            val = midia.get(campo)
-            if val and ("tem_imagem.png" in val or "imagens/" in val):
-                nome_img = f"{id_unico}_{campo}.png"
-                caminho_img_saida = pasta_imagens / nome_img
-
-                if num_q == 1 and campo == "imagem_inicio":
-                    rects_imagens = []
-                    for img in pag_encontrada.get_images():
-                        xref = img[0]
-                        for bbox in pag_encontrada.get_image_rects(xref):
-                            if bbox.width > 150 and bbox.height > 150:
-                                rects_imagens.append(bbox)
-
-                    if rects_imagens:
-                        target_rect = rects_imagens[0]
-                        target_rect.x0 = max(0, target_rect.x0 - 8)
-                        target_rect.y0 = max(0, target_rect.y0 - 8)
-                        target_rect.x1 = min(pag_encontrada.rect.width, target_rect.x1 + 8)
-                        target_rect.y1 = min(pag_encontrada.rect.height, target_rect.y1 + 8)
-                    else:
-                        target_rect = fitz.Rect(30, 40, 300, 320)
-                else:
-                    target_rect = fitz.Rect(30, 50, pag_encontrada.rect.width / 2, 350)
-
-                recortar_e_salvar_imagem(pag_encontrada, target_rect, caminho_img_saida)
-                midia[campo] = f"imagens/{nome_img}"
-
-    doc.close()
-
-
 # ---------------------------------------------------------------------------
 # 3. Lógica do Lote com Historico.json
 # ---------------------------------------------------------------------------
 def processar_lote_provas():
-    PASTA_IMAGENS.mkdir(parents=True, exist_ok=True)
-
     if not BASE_DIR.exists():
         print(f"Erro: O diretório '{BASE_DIR}' não existe!")
         return
 
-    arquivos_pdf = buscar_todos_os_pdfs(BASE_DIR)
+    # 🚀 ALTERAÇÃO 2: Passa o ANO_ALVO na busca dos PDFs
+    arquivos_pdf = buscar_todos_os_pdfs(BASE_DIR, ano_filtro=ANO_ALVO)
+
+    filtro_info = f" (Ano filtrado: {ANO_ALVO})" if ANO_ALVO else ""
 
     if not arquivos_pdf:
-        print(f"Nenhum arquivo PDF de prova encontrado em '{BASE_DIR}'.")
+        print(
+            f"Nenhum arquivo PDF de prova encontrado em '{BASE_DIR}'{filtro_info}."
+        )
         return
 
     historico = carregar_json_seguro(ARQUIVO_HISTORICO, [])
     questoes_consolidadas = carregar_json_seguro(CONSOLIDADO_FILE, [])
 
-    print(f"Total de PDFs encontrados: {len(arquivos_pdf)}")
+    print(f"Total de PDFs encontrados{filtro_info}: {len(arquivos_pdf)}")
 
     api_key_raw = os.getenv("GEMINI_API_KEY", "")
     if not api_key_raw:
@@ -251,29 +205,37 @@ def processar_lote_provas():
     client = genai.Client(api_key=api_key_clean)
 
     prompt_instrucoes = """
-    Você é um especialista em OCR, transcrição e estruturação de provas de concursos públicos.
-    Sua tarefa principal é extrair TODAS as questões do documento PDF anexado, preservando COM PRECISÃO ABSOLUTA as palavras em destaque.
+    You are an expert in OCR, transcription, and data structuring for public examination test papers (concursos públicos).
+    Your main task is to extract ALL questions from the attached PDF document, preserving the text, formatting, and mathematical expressions with ABSOLUTE ACCURACY.
 
     ========================================================================
-    REGRA CRÍTICA - PALAVRAS EM DESTAQUE E NEGRITO (MARKDOWN)
+    CRITICAL RULE 1 - MATHEMATICAL EXPRESSIONS & FORMULAS (LATEX)
     ========================================================================
-    1. EXTREMAMENTE IMPORTANTE: Sempre que encontrar qualquer palavra, expressão, pronome, sílaba ou frase que esteja em NEGRITO ou DESTAQUE visual no PDF original (seja no texto associado, no enunciado principal ou nas opções de alternativas), VOCÊ DEVE OBRIGATORIAMENTE ENVOLVÊ-LA COM ASTERISCOS DUPLOS `**`.
-    
-    Exemplos de aplicação obrigatória:
-    - Se no PDF estiver: "Léré, uma vila francesa... cujas ruas sinuosas..." (onde "cujas" está em negrito), transcrição: "Léré, uma vila francesa... **cujas** ruas sinuosas..."
-    - Se no PDF estiver: "...está empregado o termo só..." (onde "só" está em negrito), transcrição: "...está empregado o termo **só**..."
-    - Se nas alternativas de resposta houver pronomes ou termos em negrito, como em "às", "a", "à", envolva cada uma: "(A) **às** ... **a** ... **a** ... **às**".
+    1. EXTREMELY IMPORTANT: All mathematical expressions, equations, fractions, powers, roots, variables, and math symbols MUST be transcribed using standard LaTeX syntax wrapped in single dollar signs ($) for inline math or double dollar signs ($$) for display math.
 
-    SE VOCÊ NÃO COLOCAR OS ASTERISCOS `**` NAS PALAVRAS EM NEGRITO, A QUESTÃO FICARÁ INCOMPREENSÍVEL. REVISE CADA QUESTÃO CUIDADOSAMENTE!
+    Examples of mandatory application:
+    - Fractions & Exponents: Transcribe x^2/3 or complex fractions as `$x^{2/3}$` or `$\\frac{x^2}{3}$`.
+    - Radicals/Roots: Transcribe square or cube roots as `$\\sqrt{x}$` or `$\\sqrt[3]{x}$`.
+    - Operators: Use `$\\cdot$` or `$\\times$` for multiplication, and `$\\div$` for division.
+    - Inline Equations: "Given that $f(x) = 2x^2 + 3x - 5$, calculate..."
+    - Math inside Alternatives: (A) `$1/2$`, (B) `$\\sqrt{2}$`, (C) `$x^2 - 4 = 0$`.
 
     ========================================================================
-    DEMAIS REGRAS DE ESTRUTURA:
+    CRITICAL RULE 2 - HIGHLIGHTED AND BOLD WORDS (MARKDOWN)
     ========================================================================
-    2. ENUNCIADO: Se não houver imagens antes ou depois do enunciado, coloque o texto completo da pergunta em `enunciado_fim` e deixe `enunciado_inicio` como null.
-    3. SUPORTE DE MÍDIA: Para questões com quadrinhos/tirinhas, gráficos, ilustrações ou esquemas visuais, marque o campo correspondente (ex: `imagem_inicio`) com o texto "tem_imagem.png". Se a própria alternativa for uma imagem, preencha o campo `imagem` da alternativa com "tem_imagem.png".
-    4. TEXTO ASSOCIADO: Transcreva integralmente os textos de apoio/leitura que antecedem blocos de questões em `texto_associado`.
-    5. TAXONOMIA: Classifique a disciplina, bloco e tópico gramatical/temático de cada questão com precisão.
-    6. DADOS DA PROVA: Preencha `aplicacao` como "REG".
+    2. Whenever you encounter any word, expression, pronoun, or phrase that is in BOLD or VISUALLY HIGHLIGHTED in the original PDF (whether in supporting text, question stems, or options), YOU MUST WRAP IT WITH DOUBLE ASTERISKS `**`.
+
+    Examples:
+    - If the PDF shows: "...está empregado o termo só..." (where "só" is bold), transcribe as: "...está empregado o termo **só**..."
+    - If alternatives contain bold words, wrap them individually: "(A) **às** ... **a**".
+
+    ========================================================================
+    ADDITIONAL STRUCTURAL RULES:
+    ========================================================================
+    3. QUESTION STEM (ENUNCIADO): If there are no images before or after the question stem, place the entire question text inside `enunciado_fim` and set `enunciado_inicio` as null.
+    4. ASSOCIATED TEXT: Transcribe full reading passages/texts that precede question blocks into `texto_associado`. Preserve paragraphs and bold words.
+    5. TAXONOMY: Accurately categorize the discipline (e.g., Mathematics, Logical Reasoning, Portuguese), block, and specific topic for each question.
+    6. METADATA: Always set `aplicacao` as "REG".
     """
 
     for idx, pdf_path in enumerate(arquivos_pdf, start=1):
@@ -282,16 +244,22 @@ def processar_lote_provas():
 
         # CHECAGEM DO HISTÓRICO: Se a chave 'questoes' for True, PULA!
         if registro.get("questoes") is True:
-            print(f"[{idx}/{len(arquivos_pdf)}] ⏩ Pulando '{caminho_relativo}' (questoes já é true).")
+            print(
+                f"[{idx}/{len(arquivos_pdf)}] ⏩ Pulando '{caminho_relativo}' (questoes já é true)."
+            )
             continue
 
         ano_det = extrair_ano_caminho(str(pdf_path))
         info_ano = f" [Ano: {ano_det}]" if ano_det > 0 else ""
         print(f"\n==================================================")
-        print(f"[{idx}/{len(arquivos_pdf)}] Processando{info_ano}: {caminho_relativo}")
-        
+        print(
+            f"[{idx}/{len(arquivos_pdf)}] Processando{info_ano}: {caminho_relativo}"
+        )
+
         metadados = extrair_metadados_do_caminho(pdf_path, BASE_DIR)
-        print(f"   -> Banca: {metadados['banca']} | Ano: {metadados['ano']} | Órgão: {metadados['orgao']} | Cargo: {metadados['cargo']}")
+        print(
+            f"   -> Banca: {metadados['banca']} | Ano: {metadados['ano']} | Órgão: {metadados['orgao']} | Cargo: {metadados['cargo']}"
+        )
         print(f"==================================================")
 
         try:
@@ -304,7 +272,7 @@ def processar_lote_provas():
                 file=buffer_pdf,
                 config=types.UploadFileConfig(
                     mime_type="application/pdf",
-                    display_name="prova_vunesp_temp.pdf"
+                    display_name="prova_vunesp_temp.pdf",
                 ),
             )
 
@@ -333,11 +301,9 @@ def processar_lote_provas():
 
                 q["id"] = gerar_id_unico(metadados, num_q)
 
-            processar_recortes_pdf(pdf_path, questoes_prova, PASTA_IMAGENS)
-
             # Gravação e atualização do estado
             questoes_consolidadas.extend(questoes_prova)
-            
+
             # ✅ ATUALIZA APENAS 'questoes' PARA TRUE NO HISTÓRICO
             registro["questoes"] = True
 
@@ -345,7 +311,9 @@ def processar_lote_provas():
             salvar_json_seguro(CONSOLIDADO_FILE, questoes_consolidadas)
             salvar_json_seguro(ARQUIVO_HISTORICO, historico)
 
-            print(f"[+] Sucesso: {len(questoes_prova)} questões salvas no checkpoint.")
+            print(
+                f"[+] Sucesso: {len(questoes_prova)} questões salvas no checkpoint."
+            )
 
         except Exception as e:
             print(f"[!] Erro ao processar '{caminho_relativo}': {e}")
@@ -357,8 +325,10 @@ def processar_lote_provas():
             time.sleep(6)  # Pausa de segurança para respeitar a cota de RPM
 
     print(f"\n==================================================")
-    print(f"[OK] PROCESSO FINALIZADO!")
-    print(f"Total de questões gravadas no arquivo final: {len(questoes_consolidadas)}")
+    print(f"[OK] PROCESSO FINALIZADO PARA O ANO: {ANO_ALVO or 'TODOS'}")
+    print(
+        f"Total de questões gravadas no arquivo final: {len(questoes_consolidadas)}"
+    )
 
 
 if __name__ == "__main__":
