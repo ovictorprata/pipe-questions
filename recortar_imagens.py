@@ -153,7 +153,7 @@ def recortar_imagens_prova_individual(caminho_pdf: Path):
     print(f"   ✂️ [Etapa 2/4] Recortando imagens com Visão do Gemini...")
 
     doc = fitz.open(caminho_pdf)
-    PAGINA_INICIAL = 2
+    PAGINA_INICIAL = 1
 
     if len(doc) <= PAGINA_INICIAL:
         registro["imagens"] = True
@@ -184,7 +184,7 @@ def recortar_imagens_prova_individual(caminho_pdf: Path):
         if not (tem_imagens or tem_desenhos):
             continue
 
-        pix_full = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0))
+        pix_full = page.get_pixmap(matrix=fitz.Matrix(1.5, 1.5))
         img_bytes = pix_full.tobytes("png")
         imagem_pil = Image.open(io.BytesIO(img_bytes))
 
