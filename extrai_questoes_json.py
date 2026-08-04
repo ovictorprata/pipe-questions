@@ -24,7 +24,6 @@ CONSOLIDADO_FILE = Path("./questoes_consolidado.json")
 # ---------------------------------------------------------------------------
 class CotaEsgotadaException(Exception):
     """Exceção lançada quando todas as chaves do Gemini no .env atingem o limite diário."""
-
     pass
 
 
@@ -65,6 +64,7 @@ class Questao(BaseModel):
     prova: ProvaInfo
     taxonomia: TaxonomiaInfo
     texto_associado: Optional[str] = Field(default=None)
+    questoes_compartilhadas: List[int] = Field(default_factory=list)  # ⚡ Otimização de Tokens
     suporte_midia: SuporteMidiaInfo
     enunciado_inicio: Optional[str] = Field(default=None)
     enunciado_fim: Optional[str] = Field(default=None)
@@ -206,28 +206,24 @@ def gerar_id_unico(metadados: dict, num_questao: int) -> str:
 
 
 def chamar_gemini_com_retry(
-    pdf_path: Path, prompt_instrucoes: str, max_retries: int = 5
+    pdf_bytes: bytes, prompt_instrucoes: str, max_retries: int = 5
 ):
     arquivo_pdf = None
     client, nome_chave = gerenciador_gemini.obter_cliente()
 
-    # 🛑 Se nenhuma chave estiver disponível, dispara a exceção personalizada
     if not client:
         raise CotaEsgotadaException(
             "💥 Todas as chaves do Gemini estouraram a cota hoje!"
         )
 
     try:
-        with open(pdf_path, "rb") as f:
-            conteudo_pdf = f.read()
-
-        buffer_pdf = io.BytesIO(conteudo_pdf)
+        buffer_pdf = io.BytesIO(pdf_bytes)
 
         arquivo_pdf = client.files.upload(
             file=buffer_pdf,
             config=types.UploadFileConfig(
                 mime_type="application/pdf",
-                display_name="prova_vunesp_temp.pdf",
+                display_name="bloco_prova_vunesp.pdf",
             ),
         )
 
@@ -247,50 +243,38 @@ def chamar_gemini_com_retry(
             except Exception as e:
                 erro_str = str(e)
 
-                # Se a chave for inválida ou desativada no Cloud Platform
                 if (
                     "401" in erro_str
                     or "UNAUTHENTICATED" in erro_str
                     or "403" in erro_str
                     or "ACCOUNT_STATE_INVALID" in erro_str
                 ):
-                    print(
-                        f"   [❌] A chave {nome_chave} está inválida ou foi desativada (401/403)."
-                    )
+                    print(f"   [❌] A chave {nome_chave} está inválida ou foi desativada (401/403).")
                     if gerenciador_gemini.marcar_como_esgotada():
                         client, nome_chave = gerenciador_gemini.obter_cliente()
                         continue
                     else:
-                        raise CotaEsgotadaException(
-                            "💥 Nenhuma chave válida disponível no momento!"
-                        )
+                        raise CotaEsgotadaException("💥 Nenhuma chave válida disponível no momento!")
 
-                # Se for erro de cota / limite diário (429)
                 elif "429" in erro_str or "RESOURCE_EXHAUSTED" in erro_str:
-                    print(
-                        f"   [⚠️] Cota da chave {nome_chave} atingida (429)."
-                    )
+                    print(f"   [⚠️] Cota da chave {nome_chave} atingida (429).")
                     if gerenciador_gemini.marcar_como_esgotada():
                         client, nome_chave = gerenciador_gemini.obter_cliente()
+                        buffer_pdf.seek(0)
                         arquivo_pdf = client.files.upload(
                             file=buffer_pdf,
                             config=types.UploadFileConfig(
                                 mime_type="application/pdf",
-                                display_name="prova_vunesp_temp.pdf",
+                                display_name="bloco_prova_vunesp.pdf",
                             ),
                         )
                         continue
                     else:
-                        raise CotaEsgotadaException(
-                            "💥 Todas as chaves do Gemini estouraram a cota hoje!"
-                        )
+                        raise CotaEsgotadaException("💥 Todas as chaves do Gemini estouraram a cota hoje!")
 
-                # Se for erro 503 / Servidor Ocupado
                 elif "503" in erro_str or "UNAVAILABLE" in erro_str:
                     tempo_espera = 5 * (2 ** (tentativa - 1))
-                    print(
-                        f"   [⚠️] Servidor 503 Ocupado. Tentativa {tentativa}/{max_retries}. Aguardando {tempo_espera}s..."
-                    )
+                    print(f"   [⚠️] Servidor 503 Ocupado. Tentativa {tentativa}/{max_retries}. Aguardando {tempo_espera}s...")
                     time.sleep(tempo_espera)
                 else:
                     raise e
@@ -303,7 +287,7 @@ def chamar_gemini_com_retry(
 
 
 # ---------------------------------------------------------------------------
-# Função Principal (Processa 1 Prova)
+# Função Principal (Processa 1 Prova Fatiada)
 # ---------------------------------------------------------------------------
 def processar_prova_individual(pdf_path: Path) -> list:
     pdf_path = Path(pdf_path)
@@ -316,35 +300,27 @@ def processar_prova_individual(pdf_path: Path) -> list:
     historico = carregar_json_seguro(ARQUIVO_HISTORICO, [])
     registro = obter_ou_cadastrar_prova(caminho_relativo, historico)
 
-    # 🛡️ CHECAGEM NO HISTÓRICO
     if registro.get("questoes") is True:
-        print(
-            f"   ⏩ [Etapa 1/4] Pulando extração para '{caminho_relativo}' (já processado)."
-        )
+        print(f"   ⏩ [Etapa 1/4] Pulando extração para '{caminho_relativo}' (já processado).")
         return []
 
-    # Validação do PDF com PyMuPDF
     try:
         doc = fitz.open(pdf_path)
-        if len(doc) == 0:
+        total_paginas = len(doc)
+        if total_paginas == 0:
             print(f"   ⚠️ PDF sem páginas: '{caminho_relativo}'. Ignorando...")
             registro["questoes"] = True
             salvar_json_seguro(ARQUIVO_HISTORICO, historico)
             return []
-        doc.close()
     except Exception as e:
-        print(
-            f"   ❌ Arquivo PDF ilegível '{caminho_relativo}': {e}. Ignorando..."
-        )
+        print(f"   ❌ Arquivo PDF ilegível '{caminho_relativo}': {e}. Ignorando...")
         registro["questoes"] = True
         salvar_json_seguro(ARQUIVO_HISTORICO, historico)
         return []
 
     metadados = extrair_metadados_do_caminho(pdf_path, BASE_DIR)
     print(f"   🤖 [Etapa 1/4] Extraindo questões com Gemini: {pdf_path.name}")
-    print(
-        f"      └─ {metadados['banca']} | {metadados['ano']} | {metadados['orgao']} | {metadados['cargo']}"
-    )
+    print(f"      └─ {metadados['banca']} | {metadados['ano']} | {metadados['orgao']} | {metadados['cargo']}")
 
     prompt_instrucoes = """
     You are an expert in OCR, transcription, and data structuring for public examination test papers (concursos públicos).
@@ -367,17 +343,77 @@ def processar_prova_individual(pdf_path: Path) -> list:
     4. ASSOCIATED TEXT: Transcribe full reading passages/texts that precede question blocks into `texto_associado`. Preserve paragraphs and bold words.
     5. TAXONOMY: Accurately categorize the discipline, block, and specific topic.
     6. METADATA: Always set `aplicacao` as "REG".
+
+    ========================================================================
+    CRITICAL RULE 3 - SHARED CONTEXTS (TEXTS/COMICS)
+    ========================================================================
+    7. When encountering instructions like "Leia o texto/tira para responder às questões 03 a 09" or "questões 01 e 02":
+       - Transcribe the passage/text into `texto_associado` ONLY for the FIRST question in that range (e.g., Q03).
+       - For ALL questions in that range (e.g., Q03, Q04, Q05, Q06, Q07, Q08, Q09), YOU MUST populate the array `questoes_compartilhadas` with the exact list of integers representing those questions (e.g., [3, 4, 5, 6, 7, 8, 9]).
+       - For subsequent questions in the range, leave `texto_associado` as null, but KEEP `questoes_compartilhadas` populated with the same array.
     """
 
-    response = chamar_gemini_com_retry(pdf_path, prompt_instrucoes)
+    todas_questoes = []
+    
+    # Inicia da página 1 (pula a capa) se houver mais de 1 página
+    inicio_paginas = 1 if total_paginas > 1 else 0
+    tamanho_bloco = 3
 
-    dados_dict = json.loads(response.text)
-    questoes_prova = dados_dict.get("questoes", [])
+    for i in range(inicio_paginas, total_paginas, tamanho_bloco):
+        fim_paginas = min(i + tamanho_bloco - 1, total_paginas - 1)
+        print(f"      🔄 Processando bloco de páginas {i+1} a {fim_paginas+1} de {total_paginas}...")
 
+        novo_pdf = fitz.open()
+        novo_pdf.insert_pdf(doc, from_page=i, to_page=fim_paginas)
+        pdf_bytes = novo_pdf.write()
+        novo_pdf.close()
+
+        response = chamar_gemini_com_retry(pdf_bytes, prompt_instrucoes)
+
+        if response and response.text:
+            try:
+                dados_dict = json.loads(response.text)
+                questoes_bloco = dados_dict.get("questoes", [])
+                todas_questoes.extend(questoes_bloco)
+                print(f"         └─ Encontradas {len(questoes_bloco)} questões no bloco.")
+            except Exception as e:
+                print(f"         ❌ Erro ao decodificar JSON do bloco: {e}")
+
+        time.sleep(3.5)
+
+    doc.close()
+
+    # ---------------------------------------------------------------------------
+    # 🤖 AUTO-REPLICAÇÃO LOCAL DE TEXTOS COMPARTILHADOS (Python)
+    # ---------------------------------------------------------------------------
+    mapa_textos_compartilhados = {}
+
+    # Passo 1: Mapeia o texto associado extraído para cada número de questão declarado na lista
+    for q in todas_questoes:
+        texto = q.get("texto_associado")
+        vinculos = q.get("questoes_compartilhadas") or []
+        
+        if texto and vinculos:
+            for num_q in vinculos:
+                mapa_textos_compartilhados[num_q] = texto
+
+    # Passo 2: Copia o texto para as questões do grupo que vieram com texto_associado nulo
+    for q in todas_questoes:
+        num_orig = q.get("prova", {}).get("numero_questao_original")
+        if num_orig in mapa_textos_compartilhados and not q.get("texto_associado"):
+            q["texto_associado"] = mapa_textos_compartilhados[num_orig]
+            
+        # Remove a chave temporária para manter a estrutura limpa
+        if "questoes_compartilhadas" in q:
+            del q["questoes_compartilhadas"]
+
+    # ---------------------------------------------------------------------------
+    # 🔗 CONSOLIDAÇÃO E ATUALIZAÇÃO DE IDs
+    # ---------------------------------------------------------------------------
     questoes_consolidadas = carregar_json_seguro(CONSOLIDADO_FILE, [])
     mapa_questoes = {q["id"]: q for q in questoes_consolidadas if "id" in q}
 
-    for q in questoes_prova:
+    for q in todas_questoes:
         num_q = q["prova"]["numero_questao_original"]
         q["prova"]["banca"] = metadados["banca"]
         q["prova"]["ano"] = metadados["ano"]
@@ -388,7 +424,6 @@ def processar_prova_individual(pdf_path: Path) -> list:
         q_id = gerar_id_unico(metadados, num_q)
         q["id"] = q_id
 
-        # Preserva chaves de imagens e gabarito se a questão já existia no JSON
         if q_id in mapa_questoes:
             q_existente = mapa_questoes[q_id]
             if "suporte_midia" in q_existente:
@@ -399,14 +434,12 @@ def processar_prova_individual(pdf_path: Path) -> list:
         mapa_questoes[q_id] = q
 
     novas_questoes_consolidadas = list(mapa_questoes.values())
+    
     registro["questoes"] = True
 
     salvar_json_seguro(CONSOLIDADO_FILE, novas_questoes_consolidadas)
     salvar_json_seguro(ARQUIVO_HISTORICO, historico)
 
-    print(
-        f"   └─ ✅ Sucesso: {len(questoes_prova)} questões processadas (Total único no arquivo: {len(novas_questoes_consolidadas)})."
-    )
+    print(f"   └─ ✅ Sucesso: {len(todas_questoes)} questões processadas (Total único no arquivo: {len(novas_questoes_consolidadas)}).")
 
-    time.sleep(4)  # Pausa de segurança anti-bloqueio
-    return questoes_prova
+    return todas_questoes
