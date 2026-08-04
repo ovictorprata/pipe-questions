@@ -8,7 +8,7 @@ from prefect import flow, task
 import adicionar_gabarito_json as script_04
 import adicionar_path_imagens_json as script_03
 import extrai_questoes_json as script_01
-from extrai_questoes_json import CotaEsgotadaException
+from extrai_questoes_json import CotaEsgotadaException, extrair_ano_caminho
 import recortar_imagens as script_02
 
 # ---------------------------------------------------------------------------
@@ -119,11 +119,10 @@ def pipeline_geral():
         lista_pdfs = [p for p in lista_pdfs if str(ano_filtro) in str(p)]
         print(f"🎯 Filtro ativo para o ano: {ano_filtro}")
 
-    # Chave personalizada de ordenação por Prioridade de Nível e Ano Decrescente
+    # Ordenação por nível e ano
     def chave_ordenacao(pdf_path: Path):
         caminho_str = pdf_path.as_posix().lower()
 
-        # Definição de prioridade do nível (menor número = processado primeiro)
         if "nivel_medio" in caminho_str:
             prioridade_nivel = 1
         elif "nivel_fundamental" in caminho_str:
@@ -131,34 +130,56 @@ def pipeline_geral():
         elif "nivel_superior" in caminho_str:
             prioridade_nivel = 3
         else:
-            prioridade_nivel = 4  # Para eventuais pastas fora do padrão
+            prioridade_nivel = 4
 
-        # Extração do ano para ordenação decrescente (ex: 2026 -> -2026)
-        ano = extrair_ano_caminho(str(pdf_path))
-
+        ano = script_01.extrair_ano_caminho(str(pdf_path))
         return (prioridade_nivel, -ano, caminho_str)
 
-    # Ordena a lista de PDFs conforme os critérios estipulados
     lista_pdfs = sorted(lista_pdfs, key=chave_ordenacao)
 
-    print(f"🚀 Total de provas encontradas no disco: {len(lista_pdfs)}\n")
-
+    # 1. Carrega histórico e cria um SET com todos os caminhos já CONCLUÍDOS
     historico = carregar_historico()
+    provas_concluidas = set()
 
-    for idx, pdf_path in enumerate(lista_pdfs, start=1):
-        # ⚡ TRAVA ULTRA-RÁPIDA: Se a prova já concluiu as 4 etapas no historico.json, pula!
-        if prova_totalmente_concluida(pdf_path, historico):
-            continue
+    for reg in historico:
+        if (
+            reg.get("questoes") is True
+            and reg.get("imagens") is True
+            and reg.get("imagens_vinculadas") is True
+            and reg.get("gabarito_vinculado") is True
+        ):
+            # Normaliza tirando barras iniciais e convertendo para minúsculas
+            nome_normalizado = (
+                reg.get("nome", "").replace("\\", "/").lstrip("./").lower()
+            )
+            provas_concluidas.add(nome_normalizado)
 
+    # Helper para normalizar o caminho do arquivo no disco
+    def normalizar_caminho_pdf(pdf_path: Path) -> str:
+        try:
+            rel = pdf_path.relative_to(base_dir).as_posix()
+        except ValueError:
+            rel = pdf_path.as_posix()
+        return rel.replace("\\", "/").lstrip("./").lower()
+
+    total_no_disco = len(lista_pdfs)
+
+    # 2. FILTRO EXPLICITO: Remove as provas concluídas antes mesmo de iniciar qualquer fluxo Prefect
+    lista_pendentes = [
+        p for p in lista_pdfs if normalizar_caminho_pdf(p) not in provas_concluidas
+    ]
+
+    print(
+        f"📊 Total no disco: {total_no_disco} | Já concluídas: {len(provas_concluidas)} | 🚀 Pendentes a processar: {len(lista_pendentes)}\n"
+    )
+
+    for idx, pdf_path in enumerate(lista_pendentes, start=1):
         print(f"==================================================")
-        print(f"📄 Prova [{idx}/{len(lista_pdfs)}]: {pdf_path.name}")
+        print(f"📄 Prova [{idx}/{len(lista_pendentes)}]: {pdf_path.name}")
         print(f"==================================================")
 
         try:
             processar_prova_completa(pdf_path)
-            historico = (
-                carregar_historico()
-            )  # Atualiza a memória para a próxima iteração
 
         except CotaEsgotadaException as e:
             print("\n==================================================")
