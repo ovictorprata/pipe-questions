@@ -1,118 +1,4916 @@
 [
   {
     "nome": "nivel_fundamental/2026/RIOPRETOPREV - Agente Previdenciário/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Alumínio - SP - Contador/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Alumínio - SP - Controlador do Sistema de Controle Interno/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Alumínio - SP - Motorista/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Agente de Informática/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Agente Financeiro/prova.pdf",
-    "gemini": false,
     "questoes": true,
-    "imagens": true
+    "imagens": true,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Agente Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Condutor Parlamentar/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Controlador Interno/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Oficial Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Ouvidor Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Caraguatatuba - SP - Procurador Jurídico/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Matão - SP - Agente Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Matão - SP - Contador Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Agente Legislativo Operacional/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": true
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Analista de Recursos Humanos/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Assessor de Imprensa Legislativo/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Assessor Legislativo Contábil e Financeiro/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Assistente Técnico de Áudio/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Contador/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Engenheiro de Telecomunicações/prova.pdf",
+    "questoes": true,
     "imagens": true,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   },
   {
     "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Oficial Legislativo de Transporte/prova.pdf",
+    "questoes": true,
     "imagens": false,
-    "questoes": false
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Técnico Legislativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Técnico Legislativo em Informática/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Nova Odessa - SP - Assessor Jurídico/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Nova Odessa - SP - Assistente Legislativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Nova Odessa - SP - Auxiliar Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Nova Odessa - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Nova Odessa - SP - Jornalista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Sertãozinho - SP - Jornalista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Assistente de Informática/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Assistente de Licitações Compras e Contratos/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Assistente de Recursos Humanos/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Auxiliar de Operações e Manutenção/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Controlador Interno/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Oficial Legislativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de São Roque - SP - Procurador Jurídico/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Analista Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Analista de Informática/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Analista Legislativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Assistente de Contratações e Patrimônio/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Câmara de Votorantim - SP - Recepcionista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FAMERP - Vestibular - Processo de Transferência - Enfermagem 2ª Série/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FAMERP - Vestibular - Processo de Transferência - Medicina 2ª Série/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FAMERP - Vestibular - Processo de Transferência - Psicologia 3ª Série/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FAPESP - Analista Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FAPESP - Analista de Sistemas/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FUNAP - SP - Advogado/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/FUNAP - SP - Técnico de Segurança do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/MPE-SC - Promotor de Justiça Substituto/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/MPE-SP - Auxiliar de Promotoria I - Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Anestesiologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Cirurgia de Cabeça e Pescoço/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Cirurgia Gástrica e do Aparelho Digestivo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Clínica Geral/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Endocrinologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Endoscopia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Fisiatria/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Ginecologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Hematologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Medicina de Emergência/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Medicina do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Medicina Intensiva/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Neurologia Clínica/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Oncologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Otorrinolaringologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Patologia Clínica e Medicina Laboratorial/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Pneumologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Psiquiatria/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Radiologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/PM-SP - 2º Tenente Médico PM Estagiário Especialidade Urologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Procurador Municipal/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Professor Titular de Educação Especial PTEE/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Professor Titular de Educação Infantil PTEI/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Professor Titular de Ensino Fundamental PTEF/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Itaquaquecetuba - SP - Técnico Contábil/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Jundiaí - SP - Agente Comunitário de Saúde/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Jundiaí - SP - Assistente de Administração/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Jundiaí - SP - Médico Ginecologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Jundiaí - SP - Técnico em Laboratório/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Agente de Defesa Civil - Classe I/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Coveiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Encanador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Engenheiro Agrimensor/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Anestesista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Hematologista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Ortopedista Pediátrico Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Ortopedista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Pediatra Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Pneumologista Infantil Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Pneumologista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Proctologista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Psiquiatra Infantil Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Psiquiatra Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Socorrista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Ultrassonografista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Médico Urologista Plantonista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Oficial de Escola/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Pedreiro/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica I/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Deficiência Auditiva/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Deficiência Mental/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Educação Artística/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Educação Física/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Inglês/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Servente de Escola/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Técnico de Enfermagem do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Técnico em Farmácia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Técnico em Imobilização Ortopédica/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Osasco - SP - Zelador de Escola/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Pontal - SP - Controlador Interno/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Sorocaba - SP - Técnico de Enfermagem/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Agente Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Agente de Trânsito/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Auxiliar de Saúde Bucal/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Educador Social/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico de Familia e Comunidade/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Cardiologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Cirurgião Vascular ou Angiologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Clínico Geral/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Dermatologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Endocrinologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Fisiatra/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Ginecologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Infectologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Médico do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Neurologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Neuropediatra/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Oftalmologista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico de Iluminação/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico Eletricista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico em Enfermagem/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico em Farmácia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico em Patologia Clínica/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São José do Rio Preto - SP - Técnico em Radiologia/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de São Paulo - SP - Guarda Civil Metropolitano/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Agente Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Agente Comunitário de Saúde/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Agente da Autoridade de Trânsito/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Agente de Saneamento/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Agente Epidemiológico/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Almoxarife/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Arquiteto/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Assistente Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Assistente Social/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Auxiliar Administrativo/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Auxiliar de Enfermagem/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Auxiliar de Inclusão Escolar/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Bibliotecário/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Carpinteiro/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Coveiro/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Eletricista/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Eletricista de Autos/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Encanador/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_medio/2026/Prefeitura de Tremembé - SP - Enfermeiro/prova.pdf",
+    "questoes": true,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de Osasco - SP - Professor Adjunto de Educação Básica II - Deficiência Visual/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Agente Fiscal de Posturas/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Analista em Vigilância Sanitária - Arquiteto/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Arquiteto/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Auditor Fiscal Tributário Municipal/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Biomédico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Biólogo/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Cirurgião-Dentista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Enfermeiro/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro Agrimensor/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro Agrônomo/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro Ambiental Sanitarista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro Civil/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro de Segurança do Trabalho/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro de Trãnsito/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Engenheiro Eletricista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Farmacêutico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Fisioterapeuta/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Oncologista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Ortopedista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Pediatra/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Psiquiatra/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Especialista - Reumatologista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Plantonista Clínico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico Plantonista Pediatra/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Médico-Veterinário/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Nutricionista/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Profissional de Educação Física/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/Prefeitura de São José do Rio Preto - SP - Terapeuta Ocupacional/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/RIOPRETOPREV - Analista Contábil/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/RIOPRETOPREV - Analista Previdenciário - Tecnologia da Informação e Comunicação/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Acesso Direto - Especialidades Medicina da Família e ComunidadeMedicina IntensivaRadiologia e Diagnóstico por Imagem/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Fellow Nível 4 - Especialidade Cirurgia do Quadril/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Fellow Nível 4 - Especialidade Endoscopia Ginecológica/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Pré - Requisito em Cirurgia Geral - Especialidade Cirurgia do Trauma/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Pré - Requisito em Cirurgia Geral eou Área de Cirurgia Básica - Especialidades Cirurgia Plástica/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2026/UNIFIPA - Residência Médica - Pré - Requisito em Pediatria - Especialidade Neonatologia/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/AC Camargo Cancer Center - Residência Multiprofissional -/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/AresPCJ - SP - Analista de Fiscalização e Regulação - Área/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/AresPCJ - SP - Analista de Ouvidoria/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/AresPCJ - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/AresPCJ - SP - Procurador Jurídico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Analista de Suporte à Regulação/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Especialista em Regulação e Fiscalização de Serviços Públicos - Área de ConhecimentoÊnfases  Parceria/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Especialista em Regulação e Fiscalização de Serviços Públicos - Área de ConhecimentoÊnfases Econômico - Financeira/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Especialista em Regulação e Fiscalização de Serviços Públicos - Área de ConhecimentoÊnfases Energia Elétrica/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Especialista em Regulação e Fiscalização de Serviços Públicos - Área de ConhecimentoÊnfases Gás Canalizado/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/ARSESP - Especialista em Regulação e Fiscalização de Serviços Públicos - Área de ConhecimentoÊnfases Saneamento Básico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Butantan - SP - Pesquisador Científico I - Área de/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/CREF - 4ª Região SP - Analista Técnico em Educação Física/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara da Estância Balneária de Praia Grande - SP -/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara da Estância Balneária de Praia Grande - SP - Agente/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Cerquilho - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Cerquilho - SP - Controlador Interno Legislativo/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Cerquilho - SP - Oficial Legislativo de Compras e/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Cerquilho - SP - Procurador Jurídico/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Marília - SP - Contador/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Marília - SP - Repórter Apresentador/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Tatuí - SP - Agente Legislativo de Gestão -/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Tatuí - SP - Analista Legislativo - Controle/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Tatuí - SP - Analista Legislativo - Gestão/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/Câmara de Tatuí - SP - Analista Legislativo - Processo/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/EINSTEIN - Residência Multiprofissional e Uniprofissional -/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Enfermeiro/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Anestesiologia/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Cirurgia de Cabeça e/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Cirurgia Geral/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Cirurgia Torácica/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Cirurgia Vascular/prova.pdf",
+    "questoes": true,
+    "imagens": true,
+    "imagens_vinculadas": true,
+    "gabarito_vinculado": true
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Endocrinologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Gastroenterologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Ginecologia e Obstetrícia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Hematologia e Hemoteria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Infectologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Medicina do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Medicina Intensiva/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Nefrologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Nefrologia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Neonatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Neurologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Oftalmologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Oncologia Cirúrgica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Oncologia Clinica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Ortopedia e Traumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Pneumologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Psiquiatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Reumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Médico I - Especialidade Tecnólogo em Radiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Residência Médica - Pré - Requisito em Cirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Residência Médica - Pré - Requisito em Clínica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Residência Médica - Pré - Requisito em Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Residência Médica - Pré - Requisito em Radiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/FAMEMA - Residência Médica - Áreas Básicas e Acesso Direto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Biologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Biomedicina/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Enfermagem/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Farmácia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Fisioterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Fonoaudiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Nutrição/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Odontologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Psicologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Serviço Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HCFMUSP - Residência Multiprofissional - Terapia Ocupacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Acesso Direto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Cirurgia Geral ou em Área/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Hematologia e Hemoterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Medicina Intensiva ou Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Ortopedia e Traumatologia ou/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Pré - Requisito em Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/HIAE - Residência Multiprofissional e Uniprofissional -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Hospital Sírio Libanês - Residência Multiprofissional e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Hospital Sírio Libanês - Residência Médica - Acesso Direto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Hospital Sírio Libanês - Residência Médica - Prpe -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Hospital Sírio Libanês - Residência Médica - Pré -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/MPE - SP - Analista de Promotoria II Agente de Promotoria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/MPE - SP - Analista Jurídico do Ministério Público/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/MPE - SP - Analista Técnico Científico - Especialidade/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/MPE - SP - Analista Técnico Científico - Especialidade Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/MPE - SP - Analista Técnico Científico - Especialidade Engenheiro Civil/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/PM - SP - Curso de Formação de Sargentos - Seleção Interna/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Analista de Gestão de Pessoas/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Analista de Processos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Arquiteto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Assistente Social Escolar/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Dentista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Dentista - Cirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Dentista - Prótese Dental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Engenheiro - Agronomia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Engenheiro - Civil/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Engenheiro de Alimentos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Especialista Cultural e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Especialista em Informação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Especialista em Informação -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Farmacêutico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Fisioterapeuta/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Físico - Medicina/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Cardiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Cirurgia Vascular/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Coloproctologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Endocrinologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Endoscopia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Gastroenterologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Geriatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Ginecologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Hematologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Infectologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Mastologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Medicina do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Medicina Física e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Neurologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Neuropediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Ortopedia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Otorrinolaringologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Patologia Clínica e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Pneumologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Psiquiatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Radiologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Reumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Ultrassonografia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Médico - Urologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Nutricionista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Procurador do Município I/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Professor Adjunto I -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Professor de Educação Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Psicólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Campinas - SP - Psicólogo Escolar/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Guararapes - SP - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Guararapes - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Guararapes - SP - Professor de Educação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Guararapes - SP - Psicólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Advogado do CREAS/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Auditor/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Enfermeiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Fisioterapeuta Neurológico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico - Ginecologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico - Pediatra - UBS/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico - Pediatra - Urgência e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico - Psiquiatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico - Urgência e Emergência/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico Cirurgião Geral -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico Clínico Geral - UBS/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Médico do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Orientador Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Professor Educação Básica II -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itapevi - SP - Terapeuta Ocupacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Analista de Procuradoria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Analista de Recursos Humanos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Auditor Fiscal de Rendas/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Auxiliar de Controlador Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Biólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Cirurgião - Dentista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Controlador - Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Coordenador de Eventos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Coordenador Pedagógico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Dentista - Endodontista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Dentista - Periodontista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Dentista Clínico - Geral -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Diretor de Escola/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Educador Ambiental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Enfermeiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Enfermeiro do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Enfermeiro II - 12x36/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Agrimensor/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Agrônomo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Ambiental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Civil/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Civil com/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Engenheiro Florestal/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Farmacêutico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Fisioterapeuta/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Gerontólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Geólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Historiador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Médico - Veterinário Cirurgião/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Nutricionista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Orientador Educacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Orientador Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Desenvolvimento/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Ensino Básico II/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Bateria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Flauta/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Guitarra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Piano/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Teclado/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Viola/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Professor de Música - Violino/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Psicopedagogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Psicólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Supervisor de Ensino/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Terapeuta Ocupacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Técnico Desportivo II/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Técnico Tributário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Itatiba - SP - Zootecnista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Biólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Educador Infantil/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Médico Pediatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor I - Educação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Arte/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Biologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Ciências/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Educação Física/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Filosofia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Física/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Geografia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - História/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Língua/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Matemática/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Português/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Jundiaí - SP - Professor II - Química/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Cirurgião - Dentista -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Cirurgião - Dentista - Cirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Cirurgião - Dentista - PNE/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Cirurgião - Dentista - Prótese/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Enfermeiro de Estratégia de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Enfermeiro Intervencionista -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Osasco - SP - Médico Regulador e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Paulínia - SP - Analista de Procuradoria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Paulínia - SP - Procurador do Município/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Paulínia - SP - Técnico em Recursos Humanos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Bibliotecário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Dentista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Educador de Saúde/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Educador Físico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Fisioterapeuta/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Médico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Médico Psiquiatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Médico Sanitarista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Nutricionista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Professor de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Professor I/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Psicopedagogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Presidente Prudente - SP - Supervisor de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Analista de Orçamento e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Dentista Clínico Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Dentista Endodontista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Dentista Odontopediatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Dentista para Pessoas com/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Dentista Periodontista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Enfermeiro 30 Horas/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Engenheiro Agrônomo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Engenheiro Ambiental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Farmacêutico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Fiscal Tributário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Fisioterapeuta/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Jornalista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Cardiologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Geriatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Hematologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Nefrologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Neurologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Pediatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Pneumologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Psiquiatra Infantil/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Reumatologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Médico Veterinário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Nutricionista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Professor de Educação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Psicopedagogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sertãozinho - SP - Subcontador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Enfermeiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Fonoaudiólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Médico I - Clínico Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Médico I - Ginecologista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Médico I - Pediatra/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Médico II - Clínico Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Professor de Educação Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Professor de Educação Básica I/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Sorocaba - SP - Secretário de Escola/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Nutricionista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Professor da Educação Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Professor I - Educação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Psicólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Tremembé - SP - Secretário de Escola/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Vista Alegre do Alto - SP - Agente Escolar/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/Prefeitura de Vista Alegre do Alto - SP - Químico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Assistente de Diretor de EscolaCoordenador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Diretor de Escola/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Diretor de Escola - Promoção do QM 2022/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Alemão - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Arte/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Arte -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Arte - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Biologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Biologia -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Ciências/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Ciências -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Educação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Espanhol/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Espanhol -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Filosofia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Filosofia -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Francês/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Francês - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Física/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Física -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Física - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Geografia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Geografia -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - História/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - História -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Inglês/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Inglês -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Inglês - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Italiano/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Italiano -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Língua/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Matemática/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Matemática -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Psicologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Psicologia -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Química/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Química -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Química - QM/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Sociologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Educação Básica II - Sociologia -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Ensino Fundamental e Médio -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Ensino Fundamental e Médio - Anos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Professor de Ensino Fundamental e Médio - Artes/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Supervisor de Ensino/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Supervisor de Ensino - Promoção do QM 2019/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Supervisor de Ensino - Promoção do QM 2020/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Supervisor de Ensino - Promoção do QM 2022/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SEDUC - SP - Supervisor de Ensino - Promoção do QM 2023/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Angiologia ou Cirurgia Vascular ou Radiologia e Diagnóstico por Imagem/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Cardiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Cirurgia Geral ou Área Cirúrgica Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Clínica Médica ou Cirurgia Geral ou Área Cirúrgica Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Ginecologia e Obstetrícia ou Cirurgia Geral ou Área Cirúrgica Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Hematologia e Hemoterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Medicina de Emergência ou Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Ortopedia e Traumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Otorrinolaringologia ou Cirurgia Geral ou Área Cirúrgica Básica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Pediatria ou Medicina Intensiva/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/SES - SP - Residência Médica - Pré - Requisito em Pediatria ou Oncologia Clínica ou Hematologia e Hemoterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TCE - SP - Auditor de Controle Externo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TCE - SP - Auditor de Controle Externo - Administração/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - RJ - Juiz Substituto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - RJ - Juiza Substitutoa/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - SP - Analista de Sistemas Judiciário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - SP - Assistente Social Judiciário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - SP - Contador Judiciário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - SP - Juiz Substituto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/TJ - SP - Psicólogo Judiciário/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UEA - Sistema de Ingresso Seriado - 1ª Série do Ensino/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UEA - Sistema de Ingresso Seriado - 3ª Série do Ensino/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Analista de Informática II - Área de Atuação Redes/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Informática II - Redes Infraestrutura/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Informática II - Área de Atuação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Informática II Área de Atuação Redes/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Suporte Acadêmico II - Recursos/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Suporte Acadêmico II - Área de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Suporte Acadêmico III - Área de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Suporte Acadêmico III Área de atuação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente de Suporte Acadêmico IV - Área de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente Social - Área de Atuação Assistência e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente Técnico Administrativo II - Área de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Assistente Técnico de Informática II - Área de/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Bibliotecário - Edital nº 80/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Enfermeiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Enfermeiro - Área de Atuação Enfermagem do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Enfermeiro - Área de Atuação Saúde Mental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Jornalista - Área de Atuação Produção Jornalística/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico - Área de Atuação Medicina do Trabalho -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico - Área de Atuação Medicina do Trabalho e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico - Área de Atuação Psiquiatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico - Área de atuação Saúde Coletiva/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico Área de Atuação Saúde da Família e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Médico Área de atuação Toxicologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Nutricionista - Edital nº 144/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Pedagogo - Área de Atuação Psicopedagogia - Edital/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Psicólogo - Área de Atuação Atendimento Educacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Psicólogo - Área de Atuação Psicologia Educacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Psicólogo - Área de Atuação Saúde do Estudante/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNESP - Regente de Coral - Área de Atuação Gestão Cultural/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Alergia e Imunologia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Anestesiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cardiologia Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cardiologia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia do Aparelho Digestivo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia Geral/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia PlásticaCirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia TorácicaCirurgia Oncológica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Cirurgia Vascular/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Clínica MédicaOncologia Clínica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Ecocardiografia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Ecografia Vascular com Doppler/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Endoscopia Digestiva/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Endoscopia Respiratória/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Gastroenterologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Gastroenterologia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Genética Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Ginecologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Ginecologia e Obstetrícia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Hematologia e Hemoterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Hematologia e Hemoterapia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Hemodinâmica e Cardiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Infectologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Infectologia Hospitalar/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina de Emergência/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina de Família e Comunidade/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina Intensiva/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina Intensiva Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina Laboratorial/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Medicina Preventiva e Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Médico do Adolescente/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Nefrologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Neonatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Neurocirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Neurofisiologia Clínica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Neurologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Nutrologia Adulto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Oftalmologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Ortopedia e Traumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área OrtopediaCirurgia de Mão/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Patologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área PediatriaEndocrinologia Pediátrica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Pneumologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Psiquiatria da Infância e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área PsiquiatriaPronto - Socorro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área PsiquiatriaPsicogeriatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Radiologia e Diagnóstico por/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Reumatologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2025/UNIFESP - Médico - Área Urologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/AC Camargo Cancer Center - Programa de Residência/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Enfermeiro do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Administrador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Advogado/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Analista de Comércio/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Analista de Sistemas/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Assistente Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Biólogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Economista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Estatístico/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Jornalista/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Oceanógrafo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Pedagogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Tecnólogo Ambiental/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Especialista Portuário - Técnico em Comunicação/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/APS - SP - Medico do Trabalho/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Alumínio - SP - Oficial de Comunicação Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Campinas - SP - Analista Legislativo -/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Campinas - SP - Analista Legislativo - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Campinas - SP - Analista Legislativo - Pedagogo/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Campinas - SP - Analista Legislativo - TI/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/Câmara de Campinas - SP - Procurador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/DESENVOLVE - SP - Advogado/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/DESENVOLVE - SP - Analista de Sistemas/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/DESENVOLVE - SP - Auditor/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/DESENVOLVE - SP - Contador/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/DESENVOLVE - SP - Engenheiro/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Enfermagem/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Farmácia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Fisioterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Fonoaudiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Nutrição/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Psicologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Multiprofissional - Terapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Acesso Direto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Cirurgia Geral ou em Área/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Hematologia e Hemoterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Medicina Intensiva ou/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/EINSTEIN - Residência Médica - Pediatria/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Biologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Biomedicina/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Farmácia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Fisioterapia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Fonoaudiologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Odontologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Psicologia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Serviço Social/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal - Terapia Ocupacional/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HCFMUSP - Residência Multiprofisisonal e em Área/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HIAE - Residência Médica - Acesso Direto/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HIAE - Residência Médica - Pré - Requisito em Cirurgia/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HIAE - Residência Médica - Pré - Requisito em Clínica Médica/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
+  },
+  {
+    "nome": "nivel_superior/2024/HIAE - Residência Médica - Pré - Requisito em Hematologia e/prova.pdf",
+    "questoes": false,
+    "imagens": false,
+    "imagens_vinculadas": false,
+    "gabarito_vinculado": false
   }
 ]

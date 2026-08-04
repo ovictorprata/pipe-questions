@@ -1,0 +1,165 @@
+import base64
+import json
+import os
+import time
+from pathlib import Path
+
+from dotenv import load_dotenv
+import fitz  # PyMuPDF
+from groq import Groq
+
+# ---------------------------------------------------------------------------
+# 1. Configuração de Ambiente e Cliente Groq
+# ---------------------------------------------------------------------------
+load_dotenv()
+
+api_key = os.getenv("GROQ_API_KEY")
+if not api_key:
+    raise ValueError("❌ GROQ_API_KEY não foi encontrada no seu arquivo .env!")
+
+client_groq = Groq(api_key=api_key)
+
+
+# ---------------------------------------------------------------------------
+# 2. Função de Processamento do PDF
+# ---------------------------------------------------------------------------
+def testar_recorte_pdf_groq(caminho_pdf: str):
+    pdf_path = Path(caminho_pdf)
+
+    if not pdf_path.exists():
+        print(f"❌ Arquivo não encontrado: {pdf_path}")
+        return
+
+    print(f"🚀 Iniciando teste com GROQ (Vision) na prova: {pdf_path.name}")
+
+    pasta_destino = pdf_path.parent / "teste_imagens_output"
+    pasta_destino.mkdir(parents=True, exist_ok=True)
+
+    doc = fitz.open(pdf_path)
+    print(f"📄 Total de páginas no PDF: {len(doc)}")
+
+    prompt_instrucoes = """
+    Analyze this exam page and identify all visual elements like charts, tables, charges, diagrams, or schemas.
+    
+    Output strictly a JSON object matching this structure:
+    {
+      "figuras": [
+        {
+          "tipo": "grafico|tabela|charge|diagrama",
+          "numero_questao": "10",
+          "ymin": 100,
+          "xmin": 50,
+          "ymax": 400,
+          "xmax": 900
+        }
+      ]
+    }
+    Use 0 to 1000 normalized coordinates for bounding boxes.
+    """
+
+    qtd_total_figuras = 0
+
+    for idx_pagina in range(2, len(doc)):
+        num_pagina = idx_pagina + 1
+        page = doc[idx_pagina]
+
+        tem_imagens = len(page.get_images()) > 0
+        tem_desenhos = len(page.get_drawings()) > 30
+
+        if not (tem_imagens or tem_desenhos):
+            print(
+                f"   ⏩ Página {num_pagina}: Pulada localmente (apenas texto)."
+            )
+            continue
+
+        print(
+            f"   ⚡ Página {num_pagina}: Enviando para análise visual ultra-rápida na Groq..."
+        )
+
+        pix_full = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0))
+        img_b64 = base64.b64encode(pix_full.tobytes("png")).decode("utf-8")
+
+        inicio = time.time()
+        try:
+            # Chamada direta para a API da Groq (Modelo Llama 3.2 Vision)
+            response = client_groq.chat.completions.create(
+                model="llama-3.2-11b-vision-preview",
+                messages=[
+                    {
+                        "role": "user",
+                        "content": [
+                            {"type": "text", "text": prompt_instrucoes},
+                            {
+                                "type": "image_url",
+                                "image_url": {
+                                    "url": f"data:image/png;base64,{img_b64}"
+                                },
+                            },
+                        ],
+                    }
+                ],
+                response_format={"type": "json_object"},
+                temperature=0.1,
+            )
+
+            tempo_resposta = round(time.time() - inicio, 2)
+            conteudo = response.choices[0].message.content
+
+            print(f"      ⏱️ Groq respondeu em apenas {tempo_resposta}s!")
+
+            dados_dict = json.loads(conteudo)
+            figuras = dados_dict.get("figuras", [])
+
+            if not figuras:
+                print(f"      └─ Nenhuma figura identificada.")
+                continue
+
+            largura_pdf, altura_pdf = page.rect.width, page.rect.height
+
+            for idx, fig in enumerate(figuras):
+                x0 = (fig.get("xmin", 0) / 1000.0) * largura_pdf
+                y0 = (fig.get("ymin", 0) / 1000.0) * altura_pdf
+                x1 = (fig.get("xmax", 1000) / 1000.0) * largura_pdf
+                y1 = (fig.get("ymax", 1000) / 1000.0) * altura_pdf
+
+                caixa_corte = fitz.Rect(x0, y0, x1, y1).intersect(page.rect)
+
+                if caixa_corte.width < 10 or caixa_corte.height < 10:
+                    continue
+
+                pix_recorte = page.get_pixmap(
+                    matrix=fitz.Matrix(300 / 72, 300 / 72), clip=caixa_corte
+                )
+
+                num_q = str(fig.get("numero_questao", "00")).strip()
+                tipo_fmt = (
+                    str(fig.get("tipo", "figura"))
+                    .lower()
+                    .strip()
+                    .replace(" ", "_")
+                )
+
+                nome_arquivo = (
+                    f"pag{num_pagina}_q{num_q}_{tipo_fmt}_{idx + 1}.png"
+                )
+                caminho_salvar = pasta_destino / nome_arquivo
+                pix_recorte.save(str(caminho_salvar))
+
+                qtd_total_figuras += 1
+                print(f"      ✂️ Salvo: {caminho_salvar.name}")
+
+            time.sleep(1)
+
+        except Exception as e:
+            print(f"      ❌ Erro ao processar página {num_pagina}: {e}")
+
+    print("\n==================================================")
+    print(f"✅ TESTE COM GROQ FINALIZADO!")
+    print(f"Total de figuras recortadas: {qtd_total_figuras}")
+    print(f"Confira os arquivos gerados em: {pasta_destino.resolve()}")
+
+
+if __name__ == "__main__":
+    CAMINHO_EXEMPLO_PDF = "./provas_vunesp/nivel_medio/2026/Câmara de Mogi das Cruzes - SP - Assessor Legislativo Contábil e Financeiro/prova.pdf"
+
+    testar_recorte_pdf_groq(CAMINHO_EXEMPLO_PDF)
